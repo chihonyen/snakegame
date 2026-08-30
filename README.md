@@ -1,11 +1,49 @@
-<div align="center">
+# 貪食蛇遊戲 (Snake Game) 🐍
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+一個採用現代簡潔風格設計的經典前端貪食蛇網頁遊戲，具備流暢的操作手感、計分系統、音效反饋以及遊戲結束後的重玩機制。
 
-  <h1>Built with AI Studio</h2>
+![Snake Game Preview](https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&auto=format&fit=crop&q=80)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## ✨ 核心特色 (Features)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- 🎮 **鍵盤與觸控雙支援**：
+  - 方向鍵 (`↑` `↓` `←` `→`) 或 `W` `A` `S` `D` 操作移動方向。
+  - `Space` 空白鍵：暫停 / 繼續 / 開始遊戲。
+  - `R` 鍵：隨時重新開始遊戲。
+  - `Enter` 鍵：遊戲結束後一鍵重玩。
+  - 畫面下方配備虛擬方向鍵 (D-Pad)，方便手機與觸控設備使用。
+- 📊 **即時計分與紀錄系統**：
+  - 目前得分、歷史最高分（利用 `localStorage` 本地儲存持久化保存）。
+  - 果實累積數量、當前蛇身長度與遊戲存活時間計時。
+- 🍎 **多樣化果實機制**：
+  - **經典紅蘋果** (+10 分)：穩健增長蛇身長度。
+  - **✨ 限時金色果實** (+30 分)：隨機觸發，自帶倒數計時與金色粒子光暈！
+- 🎛️ **自訂遊戲設定**：
+  - **難度調整**：休閒 (慢速)、標準 (經典)、極速 (高速挑戰)。
+  - **邊界模式**：經典碰壁死亡 vs 穿牆模式。
+  - **音效系統**：內建 Web Audio API 合成音效，無需額外下載音訊檔，支援一鍵靜音。
+- 🎨 **現代簡潔視覺**：
+  - 深色黑曜石底色、翡翠綠光澤蛇身與發光眼睛。
+  - 吃下果實與打破紀錄時的動態粒子特效與彩帶效果 (`canvas-confetti`)。
 
-</div>
+## 🚀 快速啟動 (Getting Started)
+
+```bash
+# 安裝依賴套件
+npm install
+
+# 啟動開發伺服器
+npm run dev
+
+# 構建生產版本 (打包至 dist/)
+npm run build
+```
+
+## 🛠️ 技術棧 (Tech Stack)
+
+- **框架**：React 19 + TypeScript
+- **建置工具**：Vite
+- **樣式**：Tailwind CSS
+- **畫布渲染**：HTML5 Canvas API
+- **音效**：Web Audio API
+- **圖示**：Lucide React

@@ -1,0 +1,6 @@
+{
+  "name": "貪食蛇 Snake Game",
+  "description": "簡潔現代風格的經典貪食蛇遊戲，支援鍵盤操作、計分系統與即時重玩。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
